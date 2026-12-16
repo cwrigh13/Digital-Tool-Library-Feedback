@@ -3,11 +3,13 @@
     max-height: 0;
     opacity: 0;
     overflow: hidden;
+    visibility: hidden; /* keep the collapsed field out of the tab order */
     transition: all 0.5s ease-in-out;
 }
 #creationLinkContainer.visible {
     max-height: 200px; /* Adjust as needed */
     opacity: 1;
+    visibility: visible;
 }
 
 /* New Language Button Styles */
@@ -97,4 +99,10 @@
 .feedback-type-button.active svg {
     color: white;
     transform: scale(1.1);
+}
+/* Visible keyboard focus for the custom buttons */
+.language-button:focus-visible,
+.feedback-type-button:focus-visible {
+    outline: 3px solid #007582;
+    outline-offset: 2px;
 }
