@@ -44,6 +44,10 @@ GitHub Pages serves `index.html` from the root of the `main` branch (Settings > 
 - Sending feedback anywhere (email, a form service or a database).
 - Staff view of submitted feedback.
 
+## Author
+
+Built by [Court Laszlo Wright](https://www.cwrigh13.com/).
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
